@@ -1,0 +1,153 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into as of March 1, 2026 ("Effective Date"), by and between Apex Solutions Group, Inc., a Delaware corporation with its principal place of business at 2400 Market Street, Suite 1200, Philadelphia, PA 19103 ("Provider"), and Meridian Healthcare Systems, LLC, a New Jersey limited liability company with its principal place of business at 500 Campus Drive, Florham Park, NJ 07932 ("Client").
+
+RECITALS
+
+WHEREAS, Provider is in the business of providing technology consulting, software development, data analytics, and managed IT services to enterprise clients; and
+
+WHEREAS, Client desires to engage Provider to perform certain professional services related to Client's digital transformation initiative, electronic health record integration, and patient data analytics platform; and
+
+WHEREAS, the parties wish to establish the general terms and conditions under which Provider will perform services for Client pursuant to individual Statements of Work.
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements set forth herein, and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties agree as follows:
+
+ARTICLE 1: DEFINITIONS
+
+1.1 "Authorized Users" means Client's employees, contractors, and agents who are authorized by Client to access and use the Deliverables in connection with Client's internal business operations.
+
+1.2 "Change Order" means a written document signed by both parties that modifies the scope, timeline, fees, or other terms of an existing Statement of Work.
+
+1.3 "Confidential Information" means all non-public information disclosed by one party to the other, whether orally, in writing, or by inspection, including but not limited to: trade secrets, business plans, financial data, patient health information, technical specifications, source code, algorithms, customer lists, pricing strategies, and any information marked as "Confidential" or that a reasonable person would understand to be confidential given the nature of the information and the circumstances of disclosure.
+
+1.4 "Deliverables" means all work product, software, documentation, reports, analyses, designs, and other materials created by Provider in the performance of Services under a Statement of Work.
+
+1.5 "Intellectual Property Rights" means all patents, copyrights, trademarks, trade secrets, and other intellectual property rights, including all applications and registrations relating thereto.
+
+1.6 "Personal Health Information" or "PHI" has the meaning set forth in the Health Insurance Portability and Accountability Act of 1996 ("HIPAA") and its implementing regulations.
+
+1.7 "Services" means the professional services to be performed by Provider as described in each Statement of Work executed under this Agreement.
+
+1.8 "Statement of Work" or "SOW" means a document executed by both parties that describes the specific Services to be performed, Deliverables to be provided, timeline, fees, and other project-specific terms.
+
+ARTICLE 2: SERVICES AND STATEMENTS OF WORK
+
+2.1 Engagement. Provider shall perform Services for Client as described in one or more Statements of Work executed by both parties. Each SOW shall reference this Agreement and shall be subject to the terms and conditions hereof. In the event of a conflict between this Agreement and any SOW, the terms of the SOW shall control with respect to the Services described therein.
+
+2.2 Statement of Work Requirements. Each SOW shall include, at a minimum: (a) a description of the Services to be performed; (b) the Deliverables to be provided; (c) the project timeline with milestones; (d) acceptance criteria for each Deliverable; (e) the fees and payment schedule; (f) the Provider personnel assigned to the project; and (g) any Client obligations or dependencies.
+
+2.3 Change Orders. Either party may request changes to an existing SOW by submitting a written Change Order request. No change shall be effective until both parties have executed a written Change Order. Provider shall assess the impact of each requested change on the project timeline and fees within five (5) business days of receipt of the request.
+
+2.4 Provider Personnel. Provider shall assign qualified personnel with appropriate skills and experience to perform the Services. Provider shall not replace key personnel identified in a SOW without prior written consent of Client, which consent shall not be unreasonably withheld. Provider shall ensure that all personnel performing Services have executed confidentiality and invention assignment agreements consistent with the terms of this Agreement.
+
+2.5 Subcontractors. Provider may engage subcontractors to perform portions of the Services, provided that: (a) Provider obtains Client's prior written approval for each subcontractor; (b) Provider remains fully responsible for the performance of all subcontractors; (c) each subcontractor is bound by confidentiality and data protection obligations at least as restrictive as those set forth in this Agreement; and (d) Provider shall be liable for all acts and omissions of its subcontractors as if they were Provider's own.
+
+ARTICLE 3: FEES AND PAYMENT
+
+3.1 Fees. Client shall pay Provider the fees set forth in each SOW. Unless otherwise specified in the applicable SOW, Provider shall invoice Client monthly in arrears for time-and-materials engagements, and upon achievement of milestones for fixed-fee engagements.
+
+3.2 Expenses. Client shall reimburse Provider for reasonable, pre-approved travel and out-of-pocket expenses incurred in connection with the performance of Services. All expenses exceeding Five Hundred Dollars ($500.00) require prior written approval from Client.
+
+3.3 Payment Terms. Client shall pay all undisputed invoices within thirty (30) days of receipt. Late payments shall accrue interest at the rate of one and one-half percent (1.5%) per month, or the maximum rate permitted by applicable law, whichever is less. Client shall notify Provider in writing of any disputed invoice amounts within fifteen (15) days of receipt, specifying the nature and basis of the dispute in reasonable detail.
+
+3.4 Taxes. All fees are exclusive of applicable taxes. Client shall be responsible for all sales, use, and value-added taxes arising from the transactions contemplated by this Agreement, excluding taxes based on Provider's income.
+
+3.5 Rate Adjustments. Provider may adjust its standard hourly rates once per calendar year upon sixty (60) days' prior written notice to Client, provided that no rate increase shall exceed five percent (5%) of the then-current rate. Rate adjustments shall not apply to SOWs executed prior to the effective date of the adjustment.
+
+ARTICLE 4: INTELLECTUAL PROPERTY
+
+4.1 Client Ownership of Deliverables. Subject to Section 4.2, all Deliverables created by Provider specifically for Client under a SOW shall be considered "works made for hire" to the extent permitted by applicable law. To the extent any Deliverable does not qualify as a work made for hire, Provider hereby irrevocably assigns to Client all right, title, and interest in and to such Deliverable, including all Intellectual Property Rights therein.
+
+4.2 Provider Pre-Existing IP. Provider retains all right, title, and interest in and to any pre-existing intellectual property, tools, frameworks, libraries, methodologies, and know-how owned or developed by Provider prior to or independent of this Agreement ("Provider IP"). To the extent any Provider IP is incorporated into a Deliverable, Provider hereby grants Client a non-exclusive, perpetual, irrevocable, worldwide, royalty-free license to use, modify, and create derivative works of such Provider IP solely as embedded in or necessary to use the Deliverable.
+
+4.3 Client Materials. Client retains all right, title, and interest in and to all materials, data, content, and intellectual property provided by Client to Provider for use in connection with the Services ("Client Materials"). Provider shall use Client Materials solely for the purpose of performing the Services and shall return or destroy all Client Materials upon completion or termination of the applicable SOW.
+
+4.4 Feedback. To the extent Client provides suggestions, enhancement requests, or other feedback regarding Provider's products or services ("Feedback"), Client hereby grants Provider a non-exclusive, perpetual, irrevocable, worldwide, royalty-free license to use, modify, and incorporate such Feedback into Provider's products and services without obligation to Client.
+
+ARTICLE 5: CONFIDENTIALITY
+
+5.1 Obligations. Each party shall: (a) hold the other party's Confidential Information in strict confidence; (b) not disclose Confidential Information to any third party except as expressly permitted herein; (c) use Confidential Information solely for the purposes of this Agreement; and (d) protect Confidential Information using at least the same degree of care it uses to protect its own confidential information, but in no event less than reasonable care.
+
+5.2 Permitted Disclosures. A party may disclose Confidential Information to its employees, contractors, and advisors who have a need to know such information for the purposes of this Agreement, provided that such persons are bound by confidentiality obligations at least as restrictive as those set forth herein. A party may also disclose Confidential Information to the extent required by applicable law, regulation, or court order, provided that the disclosing party gives the other party prompt written notice (to the extent legally permitted) and cooperates in any effort to obtain protective treatment.
+
+5.3 Exclusions. Confidential Information does not include information that: (a) is or becomes publicly available through no fault of the receiving party; (b) was known to the receiving party prior to disclosure; (c) is independently developed by the receiving party without reference to the disclosing party's Confidential Information; or (d) is rightfully received from a third party without restriction on disclosure.
+
+5.4 Return of Confidential Information. Upon termination or expiration of this Agreement, or upon written request by the disclosing party, the receiving party shall promptly return or destroy all Confidential Information in its possession, and shall certify such return or destruction in writing within thirty (30) days. Notwithstanding the foregoing, the receiving party may retain copies of Confidential Information to the extent required by applicable law or regulation, or as part of its standard backup procedures, provided that such retained copies remain subject to the confidentiality obligations of this Agreement.
+
+ARTICLE 6: DATA PROTECTION AND HIPAA COMPLIANCE
+
+6.1 HIPAA Business Associate Agreement. The parties acknowledge that Provider may have access to PHI in the course of performing Services. The parties shall execute a Business Associate Agreement ("BAA") substantially in the form attached hereto as Exhibit A, which BAA is incorporated herein by reference.
+
+6.2 Data Security. Provider shall implement and maintain administrative, physical, and technical safeguards designed to protect the confidentiality, integrity, and availability of Client data, including PHI, in accordance with: (a) HIPAA and the HITECH Act; (b) applicable state data breach notification laws; (c) industry best practices as reflected in the NIST Cybersecurity Framework; and (d) any additional security requirements specified in the applicable SOW.
+
+6.3 Security Incident Response. Provider shall notify Client of any Security Incident (as defined in the BAA) within twenty-four (24) hours of discovery. Provider shall cooperate with Client in investigating and remediating any Security Incident, including providing all information reasonably requested by Client regarding the nature, scope, and impact of the incident.
+
+6.4 Data Location. Provider shall not store, process, or transfer Client data outside the United States without Client's prior written consent. Provider shall maintain records of all locations where Client data is stored or processed and shall make such records available to Client upon request.
+
+6.5 Audit Rights. Client shall have the right, upon thirty (30) days' prior written notice, to audit Provider's compliance with the data protection requirements of this Agreement, including the right to inspect Provider's facilities, systems, and records related to the processing of Client data. Provider shall cooperate fully with any such audit and shall promptly remediate any deficiencies identified.
+
+ARTICLE 7: REPRESENTATIONS AND WARRANTIES
+
+7.1 Mutual Representations. Each party represents and warrants that: (a) it is duly organized, validly existing, and in good standing under the laws of its jurisdiction of formation; (b) it has full power and authority to enter into this Agreement; (c) the execution and performance of this Agreement will not conflict with any other agreement to which it is a party; and (d) it shall comply with all applicable laws in the performance of its obligations hereunder.
+
+7.2 Provider Warranties. Provider represents and warrants that: (a) the Services shall be performed in a professional and workmanlike manner consistent with generally accepted industry standards; (b) the Deliverables shall conform to the specifications and acceptance criteria set forth in the applicable SOW; (c) Provider personnel performing Services shall have the qualifications, skills, and experience represented; (d) the Deliverables shall not infringe or misappropriate any third party's Intellectual Property Rights; and (e) Provider shall maintain all licenses and certifications required to perform the Services.
+
+7.3 Warranty Remedies. If any Deliverable fails to conform to the applicable warranty, Client shall notify Provider in writing within thirty (30) days of discovery, and Provider shall, at its option: (a) re-perform the applicable Services at no additional cost; or (b) refund the fees paid for the non-conforming Deliverable. This Section 7.3 states Client's sole and exclusive remedy for breach of the warranties set forth in Section 7.2.
+
+ARTICLE 8: INDEMNIFICATION
+
+8.1 Provider Indemnification. Provider shall defend, indemnify, and hold harmless Client and its officers, directors, employees, and agents from and against any and all third-party claims, damages, losses, liabilities, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to: (a) Provider's negligent or willful misconduct in the performance of Services; (b) any breach by Provider of its representations, warranties, or obligations under this Agreement; (c) any claim that a Deliverable infringes or misappropriates a third party's Intellectual Property Rights; or (d) any violation of applicable law by Provider or its personnel.
+
+8.2 Client Indemnification. Client shall defend, indemnify, and hold harmless Provider and its officers, directors, employees, and agents from and against any and all third-party claims, damages, losses, liabilities, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to: (a) Client's negligent or willful misconduct; (b) any breach by Client of its representations, warranties, or obligations under this Agreement; or (c) any claim arising from Client Materials provided by Client to Provider.
+
+8.3 Indemnification Procedures. The indemnified party shall: (a) promptly notify the indemnifying party of any claim; (b) grant the indemnifying party sole control of the defense and settlement of such claim; and (c) provide reasonable cooperation at the indemnifying party's expense. The indemnifying party shall not settle any claim that imposes obligations on the indemnified party without the indemnified party's prior written consent.
+
+ARTICLE 9: LIMITATION OF LIABILITY
+
+9.1 Exclusion of Consequential Damages. EXCEPT FOR BREACHES OF ARTICLE 5 (CONFIDENTIALITY), ARTICLE 6 (DATA PROTECTION), OR A PARTY'S INDEMNIFICATION OBLIGATIONS UNDER ARTICLE 8, NEITHER PARTY SHALL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA, OR BUSINESS OPPORTUNITY, REGARDLESS OF THE THEORY OF LIABILITY AND EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+9.2 Cap on Liability. EXCEPT FOR BREACHES OF ARTICLE 5 (CONFIDENTIALITY), ARTICLE 6 (DATA PROTECTION), OR A PARTY'S INDEMNIFICATION OBLIGATIONS UNDER ARTICLE 8, EACH PARTY'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE GREATER OF: (A) THE TOTAL FEES PAID OR PAYABLE BY CLIENT UNDER THIS AGREEMENT DURING THE TWELVE (12) MONTH PERIOD PRECEDING THE EVENT GIVING RISE TO THE LIABILITY; OR (B) ONE MILLION DOLLARS ($1,000,000).
+
+9.3 Super Cap. FOR BREACHES OF ARTICLE 5 (CONFIDENTIALITY) OR ARTICLE 6 (DATA PROTECTION), EACH PARTY'S TOTAL AGGREGATE LIABILITY SHALL NOT EXCEED THREE TIMES (3X) THE CAP SET FORTH IN SECTION 9.2.
+
+ARTICLE 10: TERM AND TERMINATION
+
+10.1 Term. This Agreement shall commence on the Effective Date and shall continue for an initial term of three (3) years ("Initial Term"). Thereafter, this Agreement shall automatically renew for successive one (1) year periods ("Renewal Terms") unless either party provides written notice of non-renewal at least ninety (90) days prior to the expiration of the then-current term.
+
+10.2 Termination for Convenience. Either party may terminate this Agreement or any SOW for convenience upon sixty (60) days' prior written notice to the other party.
+
+10.3 Termination for Cause. Either party may terminate this Agreement immediately upon written notice if: (a) the other party commits a material breach and fails to cure such breach within thirty (30) days after receipt of written notice; (b) the other party becomes insolvent, files for bankruptcy, or makes an assignment for the benefit of creditors; or (c) the other party ceases to conduct business in the normal course.
+
+10.4 Effect of Termination. Upon termination or expiration: (a) all outstanding SOWs shall terminate unless the parties agree otherwise in writing; (b) Client shall pay Provider for all Services performed and expenses incurred through the effective date of termination; (c) each party shall return or destroy the other party's Confidential Information; and (d) Provider shall deliver to Client all completed and in-progress Deliverables.
+
+10.5 Survival. The following provisions shall survive termination or expiration of this Agreement: Articles 1, 4, 5, 6, 7, 8, 9, this Section 10.5, and Article 11.
+
+ARTICLE 11: GENERAL PROVISIONS
+
+11.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the Commonwealth of Pennsylvania, without regard to its conflicts of laws principles.
+
+11.2 Dispute Resolution. Any dispute arising out of or relating to this Agreement shall first be submitted to good faith mediation administered by JAMS in Philadelphia, Pennsylvania. If mediation is unsuccessful within sixty (60) days, either party may commence litigation in the state or federal courts located in Philadelphia County, Pennsylvania, and each party hereby consents to the exclusive jurisdiction of such courts.
+
+11.3 Force Majeure. Neither party shall be liable for any failure or delay in performance due to causes beyond its reasonable control, including acts of God, natural disasters, pandemics, war, terrorism, labor disputes, government actions, or failures of third-party telecommunications or power supply, provided that the affected party gives prompt notice and uses commercially reasonable efforts to mitigate the impact.
+
+11.4 Assignment. Neither party may assign this Agreement without the prior written consent of the other party, except that either party may assign this Agreement to a successor in connection with a merger, acquisition, or sale of all or substantially all of its assets.
+
+11.5 Notices. All notices under this Agreement shall be in writing and delivered by certified mail, overnight courier, or email to the addresses set forth above (or such other address as a party may designate in writing).
+
+11.6 Entire Agreement. This Agreement, together with all SOWs and exhibits, constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior negotiations, representations, and agreements.
+
+11.7 Amendment. This Agreement may be amended only by a written instrument signed by both parties.
+
+11.8 Waiver. No waiver of any provision of this Agreement shall be effective unless in writing and signed by the waiving party. No failure or delay in exercising any right shall constitute a waiver thereof.
+
+11.9 Severability. If any provision of this Agreement is held to be invalid or unenforceable, such provision shall be modified to the minimum extent necessary to make it valid and enforceable, and the remaining provisions shall continue in full force and effect.
+
+11.10 Counterparts. This Agreement may be executed in counterparts, each of which shall be deemed an original, and all of which together shall constitute one and the same instrument.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+APEX SOLUTIONS GROUP, INC.                 MERIDIAN HEALTHCARE SYSTEMS, LLC
+By: ___________________________            By: ___________________________
+Name: Jonathan R. Whitfield               Name: Dr. Patricia Huang
+Title: Chief Executive Officer             Title: Chief Operating Officer
+Date: March 1, 2026                        Date: March 1, 2026

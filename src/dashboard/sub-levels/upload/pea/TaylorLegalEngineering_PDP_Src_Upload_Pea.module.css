@@ -1,0 +1,35 @@
+.wrapper { display: flex; flex-direction: column; gap: 1.5rem; }
+.dropzone { border: 2px dashed #333; border-radius: 16px; padding: 3rem; text-align: center; transition: all 0.3s; cursor: pointer; background: #0d0d15; }
+.dropzone:hover, .dragging { border-color: #00ff88; background: #0a1a12; }
+.dropContent { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+.dropIcon { font-size: 3rem; color: #333; line-height: 1; }
+.dragging .dropIcon { color: #00ff88; }
+.dropText { font-size: 1.2rem; color: #ccc; }
+.dropHint { color: #666; font-size: 0.85rem; }
+.dropFormats { color: #444; font-size: 0.75rem; }
+.btnRow { display: flex; gap: 0.75rem; margin-top: 0.5rem; align-items: center; }
+.browseBtn { padding: 0.5rem 1.5rem; background: #1a1a2e; border: 1px solid #333; color: #aaa; border-radius: 6px; cursor: pointer; font-size: 0.85rem; }
+.browseBtn:hover { border-color: #00ff88; color: #00ff88; }
+.sampleBtn { padding: 0.5rem 1.5rem; background: transparent; border: 1px solid #ff8800; color: #ff8800; border-radius: 6px; cursor: pointer; font-size: 0.85rem; transition: all 0.2s; }
+.sampleBtn:hover { background: #1a1208; border-color: #ffaa33; color: #ffaa33; }
+.sampleBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+.fileList { background: #0d0d15; border: 1px solid #1a1a2e; border-radius: 12px; padding: 1.5rem; }
+.fileListTitle { color: #ccc; font-size: 0.9rem; margin-bottom: 1rem; }
+.fileItem { display: flex; align-items: center; gap: 0.75rem; padding: 0.5rem 0; border-bottom: 1px solid #1a1a2e; }
+.fileItem:last-of-type { border-bottom: none; }
+.fileIcon { background: #1a1a2e; color: #00ff88; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 700; }
+.fileName { flex: 1; color: #ddd; font-size: 0.9rem; }
+.fileSize { color: #555; font-size: 0.8rem; }
+.removeBtn { background: none; border: none; color: #555; cursor: pointer; font-size: 1rem; padding: 0.25rem 0.5rem; }
+.removeBtn:hover { color: #ff4444; }
+.analyzeBtn { width: 100%; margin-top: 1rem; padding: 0.85rem; background: #00ff88; color: #0a0a0f; border: none; border-radius: 8px; font-size: 1rem; font-weight: 700; cursor: pointer; transition: all 0.2s; }
+.analyzeBtn:hover { background: #00cc66; }
+
+@media (max-width: 768px) {
+  .dropzone { padding: 2rem 1rem; }
+  .dropText { font-size: 1rem; }
+  .dropIcon { font-size: 2.5rem; }
+  .btnRow { flex-direction: column; width: 100%; }
+  .sampleBtn, .browseBtn { width: 100%; text-align: center; }
+  .fileName { font-size: 0.8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}

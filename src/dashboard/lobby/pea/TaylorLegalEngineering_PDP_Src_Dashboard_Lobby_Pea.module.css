@@ -1,0 +1,39 @@
+.container { max-width: 1200px; margin: 0 auto; padding: 2rem; min-height: 100vh; }
+.header { text-align: center; margin-bottom: 3rem; padding-top: 2rem; }
+.title { font-size: 2rem; font-weight: 700; color: #ffffff; letter-spacing: -0.5px; }
+.subtitle { color: #888; margin-top: 0.5rem; font-size: 1rem; }
+.error { background: #2a0a0a; border: 1px solid #ff4444; color: #ff6666; padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem; }
+.results { display: flex; flex-direction: column; gap: 1.5rem; }
+.scoreBar { position: relative; background: #1a1a2e; border-radius: 12px; padding: 1.5rem; overflow: hidden; }
+.scoreLabel { font-size: 0.85rem; color: #888; text-transform: uppercase; letter-spacing: 1px; }
+.scoreValue { position: absolute; right: 1.5rem; top: 1.5rem; font-size: 2rem; font-weight: 700; color: #00ff88; }
+.scoreFill { position: absolute; bottom: 0; left: 0; height: 4px; background: linear-gradient(90deg, #00ff88, #00cc66); border-radius: 0 2px 0 0; transition: width 1s ease; }
+.tabs { display: flex; gap: 0.5rem; border-bottom: 1px solid #2a2a3e; padding-bottom: 0; }
+.tab, .activeTab { padding: 0.75rem 1.5rem; border: none; background: none; color: #666; cursor: pointer; font-size: 0.9rem; border-bottom: 2px solid transparent; transition: all 0.2s; }
+.tab:hover { color: #aaa; }
+.activeTab { color: #00ff88; border-bottom-color: #00ff88; }
+.resetBtn { margin-top: 2rem; padding: 0.75rem 2rem; background: #1a1a2e; border: 1px solid #333; color: #888; border-radius: 8px; cursor: pointer; font-size: 0.9rem; transition: all 0.2s; align-self: center; }
+.resetBtn:hover { border-color: #00ff88; color: #00ff88; }
+.uploading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(10, 10, 15, 0.85); border-radius: 16px; color: #00ff88; font-size: 1.1rem; font-weight: 600; letter-spacing: 0.5px; z-index: 10; animation: pulse 1.5s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+.warning { background: #2a2200; border: 1px solid #b38600; color: #ffcc00; padding: 0.85rem 1.25rem; border-radius: 8px; font-size: 0.85rem; }
+.searchRow { display: flex; align-items: center; gap: 1rem; }
+.searchInput { flex: 1; background: #0d0d15; border: 1px solid #2a2a3e; color: #ddd; padding: 0.7rem 1rem; border-radius: 8px; font-size: 0.9rem; outline: none; transition: border-color 0.2s; }
+.searchInput:focus { border-color: #00ff88; }
+.searchInput::placeholder { color: #444; }
+.searchCount { color: #555; font-size: 0.8rem; white-space: nowrap; }
+
+@media (max-width: 768px) {
+  .container { padding: 1rem 0.75rem; }
+  .header { margin-bottom: 1.5rem; padding-top: 1rem; }
+  .title { font-size: 1.4rem; }
+  .subtitle { font-size: 0.85rem; }
+  .scoreBar { padding: 1.25rem 1rem; }
+  .scoreLabel { font-size: 0.75rem; }
+  .scoreValue { font-size: 1.4rem; right: 1rem; top: 1.25rem; }
+  .tabs { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab, .activeTab { padding: 0.6rem 0.85rem; font-size: 0.75rem; white-space: nowrap; flex-shrink: 0; }
+  .searchRow { flex-direction: column; gap: 0.5rem; }
+  .searchCount { align-self: flex-end; }
+}
